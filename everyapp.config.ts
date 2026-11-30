@@ -19,7 +19,7 @@ export default defineEveryApp({
     },
   },
   features: {
-    signup_integration: {
+    "signup-integration": {
       name: "Authenticated signup integration",
       why: "Lets an authorized app request a pending signup and reconcile explicit confirmation without sending mail here.",
       settings: [
